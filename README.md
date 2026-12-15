@@ -1,4 +1,4 @@
-# Cloud-Native Challenge L2 - Kiratech
+# Kubernetes-online-boutique
 
 Questo repository contiene la configurazione Kubernetes (Kustomize) e la documentazione tecnica per il deployment di Google Cloud Online Boutique su un cluster locale (Docker Desktop), con due ambienti logici: `dev` e `prod`.
 
