@@ -69,7 +69,6 @@ Questo repository contiene la configurazione Kubernetes (Kustomize) e la documen
 ├── docs/
 │   ├── architecture.md             Documento architetturale
 │   ├── runbook.md                  Procedure operative
-│   ├── krateo.md                   Valutazione di Krateo
 │   ├── demo.md                     Demo end-to-end
 │   ├── log-and-analysis/           Output completi di log e describe
 │   └── screenshots/                Evidenze, una cartella per argomento
